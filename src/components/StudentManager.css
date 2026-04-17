@@ -1,0 +1,43 @@
+.container {
+  width: 100%;
+  min-height: 100vh;      
+  margin: 0;
+  text-align: center;
+  background-color: #121212; 
+  color: #ffffff;            
+  padding: 20px;
+}
+
+.form input{
+  margin:5px;
+  padding:8px;
+}
+
+button{
+  padding:8px 12px;
+  margin:5px;
+  background-color:green;
+  color:white;
+  border:none;
+}
+
+.delete{
+  background-color:red;
+}
+
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #1e1e1e; /* Slightly lighter grey for the table */
+  color: white;
+}
+
+th,td{
+  border:1px solid #ddd;
+  padding:8px;
+}
+
+th {
+  background-color: #333;
+}
